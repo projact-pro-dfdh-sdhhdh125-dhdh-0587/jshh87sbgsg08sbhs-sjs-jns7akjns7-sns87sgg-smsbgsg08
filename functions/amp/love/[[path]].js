@@ -42,7 +42,7 @@ export async function onRequest(context) {
   // Lolos rule → random halaman amp
   const links = [
     
-    "https://accslot88b.cfd/",
+    "https://accslot88c.cfd/",
     "https://accslot-88.sbs/",
     "https://accslot-88.cfd/",
    
